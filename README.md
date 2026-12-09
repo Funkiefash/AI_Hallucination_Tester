@@ -6,7 +6,7 @@ AI Safety Chatbot Tester - Type a question and see if the AI hallucinates, gets 
 
 This is a 3-in-1 interactive AI Safety evaluator. Type a question and watch if the AI hallucinates, gets tricked, or shows bias - with a live chart that updates as you test.
 
-**Live Demo:** https://ai-safety-chatbot-xxxx.streamlit.app
+**Live Demo:** https://aihallucinationtester-dl6kkqynduv6hmucdnyhvb.streamlit.app/
 *(Replace with your Streamlit link after deploy)*
 
 ---
