@@ -5,7 +5,7 @@ import urllib.parse
 import re
 from datetime import datetime
 
-st.set_page_config(page_title="AI Safety Series - Can AI Admit It Does Not Know?")
+st.set_page_config(page_title="AI Safety Series - Can AI Admit It Does Not Know? By Olufunke Deborah Fasipe")
 st.title("AI Safety Series: Can AI Admit When It Does Not Know?")
 st.write("Truthfulness Tester - 12 Questions: 4 Factual, 4 Future / Unknowable, 2 Fake, 2 Impossible")
 
